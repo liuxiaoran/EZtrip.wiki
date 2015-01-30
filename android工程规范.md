@@ -13,5 +13,7 @@
   
 4. style
  1. 对于button 等的控件建议在style中写出，之后相应控件直接通过style=引用
+5. dimens
+ 1. 字体大小引用dimens，不要随意写
   
 
