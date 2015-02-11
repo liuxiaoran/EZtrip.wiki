@@ -18,7 +18,7 @@ message|string|错误信息
 
 参数|定义
 ---|---
-plat_type|第三方平台类型
+plat_type|第三方平台类型（0-QQ 1-微信 2-微博）
 plat_id|第三方平台id
 或|
 phone|手机号
