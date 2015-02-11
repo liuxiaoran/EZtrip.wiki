@@ -91,7 +91,7 @@ password|密码(可选)
 
 返回值|类型|定义
 ---|---|---
-id|String|用户id
+id|int|用户id
 new|Boolean|是否为新用户
 
 例子
@@ -99,7 +99,7 @@ new|Boolean|是否为新用户
 {
     "status": 0,
     "message": "success",
-    "id": "asdf123",
+    "id": "1",
     "new": true
 }
 ```
