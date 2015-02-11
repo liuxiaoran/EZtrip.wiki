@@ -28,7 +28,7 @@ password|密码
 
 返回值|类型|定义
 ---|---|---
-id|String|用户id
+id|int|用户id
 token|String|用户token
  | |info中的信息
 
@@ -37,7 +37,7 @@ token|String|用户token
 {
     "status": 0,
     "message": "success",
-    "id": "asdf123",
+    "id": 1,
     "name": "asdf123",
     "nickname": "asdf",
     "sex": 1,
