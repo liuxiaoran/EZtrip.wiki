@@ -40,7 +40,7 @@ token|String|用户token
     "id": 1,
     "name": "asdf123",
     "nickname": "asdf",
-    "sex": 1,
+    "gender": 1,
     "phone": "12312312312",
     "email": "test@sample.com"
 }
@@ -58,7 +58,7 @@ id|用户id
 ---|---|---
 name|String|姓名
 nickname|String|昵称
-sex|Number|性别
+gender|Number|性别
 phone|String|手机号
 email|String|电子邮箱
 avatar|String|头像url
@@ -70,7 +70,7 @@ avatar|String|头像url
     "message": "success",
     "name": "asdf123",
     "nickname": "asdf",
-    "sex": 1,
+    "gender": 1,
     "phone": "12312312312",
     "email": "test@sample.com"
 }
@@ -111,7 +111,7 @@ new|Boolean|是否为新用户
 id|用户id
 name|真实姓名(可选)
 nickname|昵称(可选)
-sex|性别(可选)
+gender|性别(可选)
 email|电子邮箱(可选)
 phone|手机号(可选)
 password|密码(可选)
