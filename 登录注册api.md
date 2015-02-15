@@ -14,7 +14,7 @@ message|string|错误信息
     "another": "thing"
 }
 ```
-####/user/login `POST`
+####/auth/login `POST`
 
 参数|定义
 ---|---
@@ -46,7 +46,7 @@ token|String|用户token
 }
 ```
 
-####/user/info `GET`
+####/users/profile `GET`
 
 参数|定义
 ---|---
@@ -76,7 +76,7 @@ avatar|String|头像url
 }
 ```
 
-####/user/register `POST`
+####/auth/register `POST`
 
 参数|定义
 ---|---
@@ -104,7 +104,7 @@ new|Boolean|是否为新用户
 }
 ```
 
-####/user/update `POST`
+####/user/profile `POST`
 
 参数|定义
 ---|---
