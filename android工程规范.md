@@ -17,7 +17,8 @@
  1. 字体大小引用dimens，不要随意写
 6. 复用第三方库
  1. http通讯使用'com.loopj.android:android-async-http:1.4.+' 异步通讯
-  [http://loopj.com/android-async-http/](http://loopj.com/android-async-http/)   
+  [http://loopj.com/android-async-http/](http://loopj.com/android-async-http/)  
+[https://github.com/loopj/android-async-http](https://github.com/loopj/android-async-http)
  2. 百度地图
  3. 聚合数据
  4. sharesdk
