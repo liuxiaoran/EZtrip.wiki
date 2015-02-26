@@ -23,5 +23,6 @@
  3. 聚合数据
  4. sharesdk
  5. mikepenz/AboutLibraries
+ 6.图片加载 [http://square.github.io/picasso/](http://square.github.io/picasso/)
  
   
