@@ -16,7 +16,7 @@ message|string|错误信息
 ```
 
 ### 通过用户id和城市名查找该用户收藏的该城市的景点
-####/user/profile/collections `GET`
+####/users/profile/collections `GET`
 
 参数|定义
 ---|---
@@ -49,7 +49,7 @@ name|String|景点名称
 ```
 
 ### 通过景点名称查找景点的推荐游览时间
-####/spot/profile `GET`
+####/spots/profile `GET`
 
 注：需要建立景点信息表，其中至少有4个字段：景点id，景点名(String)，景点推荐游览时间(int类型，单位：分钟)，景点推荐游览时间是否有可靠数据来源（int类型：值为1为是，0为否），其余的景点数据暂时通过聚合数据查找。
 <br/>
@@ -78,7 +78,7 @@ reliable|int|建议游览时间是否可靠
 ```
 
 ### 提交生成的旅行线路
-####/user/profile/routes `POST`
+####/users/profile/routes `POST`
 
 提交数据的格式为json
 
