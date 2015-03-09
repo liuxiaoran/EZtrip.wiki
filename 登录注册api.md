@@ -113,7 +113,7 @@ name|真实姓名(可选)
 nickname|昵称(可选)
 gender|性别(可选)
 email|电子邮箱(可选)
-phone|手机号(可选)
+phone|手机号(可选, 如未修改不发送该数据)
 password|密码(可选)
 avatar|头像url(可选)
 待补充|待补充
