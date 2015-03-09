@@ -21,7 +21,7 @@ message|string|错误信息
 参数|定义
 ---|---
 id|用户id
-city|查找所在城市
+city|城市名
 
 响应
 
