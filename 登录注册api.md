@@ -2,13 +2,13 @@
 返回值|类型|定义
 ---|---|---
 status|Number|错误状态
-message|string|错误信息
+message|string|信息
 各API返回数据附加在后面
 
 例子
 ```json
 {
-    "status": 0,
+    "status": 1,
     "message": "success",
     "something": "else",
     "another": "thing"
@@ -35,7 +35,7 @@ token|String|用户token
 例子
 ```json
 {
-    "status": 0,
+    "status": 1,
     "message": "success",
     "id": 1,
     "name": "asdf123",
@@ -66,7 +66,7 @@ avatar|String|头像url
 例子
 ```json
 {
-    "status": 0,
+    "status": 1,
     "message": "success",
     "name": "asdf123",
     "nickname": "asdf",
@@ -97,7 +97,7 @@ new|Boolean|是否为新用户
 例子
 ```json
 {
-    "status": 0,
+    "status": 1,
     "message": "success",
     "id": "1",
     "new": true
