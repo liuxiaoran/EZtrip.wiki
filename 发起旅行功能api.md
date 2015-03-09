@@ -1,0 +1,144 @@
+###全局返回值
+返回值|类型|定义
+---|---|---
+status|Number|错误状态
+message|string|错误信息
+各API返回数据附加在后面
+
+例子
+```json
+{
+    "status": 0,
+    "message": "success",
+    "something": "else",
+    "another": "thing"
+}
+```
+
+### 通过用户id和城市名查找该用户收藏的该城市的景点
+####/user/profile/collections/ `GET`
+
+参数|定义
+---|---
+id|用户id
+city|查找所在城市
+
+响应
+
+
+返回值|类型|定义
+---|---|---
+count|int|景点数量
+name|String|景点名称
+
+例子
+```json
+{
+    "status": 0,
+    "message": "success",
+    "count": 2,
+    "detail": [
+        {
+            "name": "景点A"
+        },
+        {
+            "name": "景点B"
+        }
+    ]
+}
+```
+
+### 通过景点名称查找景点的推荐游览时间
+####/spot/profile/ `GET`
+
+注：需要建立景点信息表，其中至少有4个字段：景点id，景点名(String)，景点推荐游览时间(int类型，单位：分钟)，景点推荐游览时间是否有可靠数据来源（int类型：值为1为是，0为否），其余的景点数据暂时通过聚合数据查找。
+<br/>
+项目开发过程中，若查找的景点不存在，则新增该景点的信息，推荐游览时间暂定为2小时，推荐游览时间数据来源可靠性设为否。
+
+参数|定义
+---|---
+name|景点名称
+
+响应
+
+
+返回值|类型|定义
+---|---|---
+time|int|建议游览时间（单位：分钟）
+reliable|int|建议游览时间是否可靠
+
+例子
+```json
+{
+    "status": 0,
+    "message": "success",
+    "time": 120,
+    "reliable": 0
+}
+```
+
+### 提交生成的旅行线路
+####/user/profile/routes/ `POST`
+
+提交数据的格式为json
+
+参数|定义
+---|---
+content|提交的数据内容
+
+json格式
+
+参数|类型|定义
+---|---|---
+id|Number|用户id
+city|String|目的地城市
+start_date|String|开始日期（格式：YYYY-MM-DD）
+day_length|int|旅游天数
+event|数组|旅行具体行程，数组的每一项代表单个行程
+day|int|单个行程相对于出发日期所在的天数（1-n）
+type|String|单个行程的类型（有如下几种可能值：spot（景点），diet（餐饮），traffic（交通），accommodation（住宿），others（其他））
+start_time|String|开始时间（格式：HH:MM）
+finish_time|String|结束时间（格式：HH:MM）
+detail|String|行程描述
+places|数组|该行程过程中的地理位置信息
+place|String|单个地理位置信息
+例子
+```json
+{
+    "id": 1,
+    "city": "城市A",
+    "start_date": "2015-11-11",
+    "day_length": 2,
+    "event":[
+        {
+            "day":1,
+            "type":"spot",
+            "start_time":"09:00",
+            "finish_time":"11:00",
+            "detail":"游览景点A",
+            "places":[
+                {
+                    "place":"位置A"
+                }
+            ]
+        },
+        {
+            "day":2,
+            "type":"traffic",
+            "start_time":"08:00",
+            "finish_time":"08:15",
+            "detail":"从位置B到位置C",
+            "places":[
+                {
+                    "place":"位置B"
+                },
+                {
+                    "place":"位置C"
+                }
+            ]
+        }
+    ]
+}
+```
+
+响应 无额外响应
