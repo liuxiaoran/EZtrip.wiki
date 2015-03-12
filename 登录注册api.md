@@ -29,7 +29,6 @@ password|密码
 返回值|类型|定义
 ---|---|---
 id|int|用户id
-token|String|用户token
  | |info中的信息
 
 例子
