@@ -28,7 +28,7 @@ password|密码
 
 返回值|类型|定义
 ---|---|---
-id|string|用户id
+id|int|用户id
 profile|array|profile中的信息
 
 例子
@@ -36,12 +36,12 @@ profile|array|profile中的信息
 {
     "status": "1",
     "message": "success",
-    "id": "1",
+    "id": 1,
     "profile":
     {
     "name": "asdf123",
     "nickname": "asdf",
-    "gender": "1",
+    "gender": 1,
     "phone": "12312312312",
     "email": "test@sample.com"
     }
@@ -72,7 +72,7 @@ avatar|String|头像url
     "message": "success",
     "name": "asdf123",
     "nickname": "asdf",
-    "gender": "1",
+    "gender": 1,
     "phone": "12312312312",
     "email": "test@sample.com"
 }
@@ -93,15 +93,15 @@ password|密码(可选)
 
 返回值|类型|定义
 ---|---|---
-id|string|用户id
+id|int|用户id
 new|Boolean|是否为新用户
 
 例子
 ```json
 {
-    "status": 1,
+    "status": “1”,
     "message": "success",
-    "id": "1",
+    "id": 1,
     "new": true
 }
 ```
