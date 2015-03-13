@@ -47,6 +47,18 @@ name|String|景点名称
     ]
 }
 ```
+###用户上传收藏的景点
+####/users/profile/collections `POST`
+
+参数|定义 
+---|--- 
+id|用户id
+city_id|城市id
+city_name|城市名字
+scenery_id|景点id
+scenery_name|景点名字
+
+
 
 ### 通过景点名称查找景点的推荐游览时间
 ####/spots/profile `GET`
