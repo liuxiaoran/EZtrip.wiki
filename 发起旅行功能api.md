@@ -54,9 +54,16 @@ name|String|景点名称
 ---|--- 
 id|用户id
 city_id|城市id
-city_name|城市名字
-scenery_id|景点id
-scenery_name|景点名字
+sid|景点id
+title|景点名字
+url|景点链接
+seller|销售方
+grade|景点等级
+price_min|最低门票
+comm_cnt|评价次数
+address|景点地址
+imgurl|图片链接
+intro|景点介绍
 
 
 
