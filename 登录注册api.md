@@ -29,7 +29,7 @@ password|密码
 返回值|类型|定义
 ---|---|---
 id|int|用户id
- | |profile中的信息
+profile|json|profile中的信息
 
 例子
 ```json
@@ -37,11 +37,14 @@ id|int|用户id
     "status": 1,
     "message": "success",
     "id": 1,
+    "profile":
+    {
     "name": "asdf123",
     "nickname": "asdf",
     "gender": 1,
     "phone": "12312312312",
     "email": "test@sample.com"
+    }
 }
 ```
 
