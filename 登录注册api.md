@@ -29,7 +29,7 @@ password|密码
 返回值|类型|定义
 ---|---|---
 id|int|用户id
- | |info中的信息
+ | |profile中的信息
 
 例子
 ```json
