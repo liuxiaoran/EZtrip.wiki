@@ -99,7 +99,7 @@ new|Boolean|是否为新用户
 例子
 ```json
 {
-    "status": “1”,
+    "status": "1",
     "message": "success",
     "id": 1,
     "new": true
