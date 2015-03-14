@@ -120,7 +120,8 @@ start_time|String|开始时间（格式：HH:MM）
 finish_time|String|结束时间（格式：HH:MM）
 detail|String|行程描述
 places|数组|该行程过程中的地理位置信息
-place|String|单个地理位置信息
+latitude|String|纬度
+longitude|String|经度
 例子
 ```json
 {
@@ -137,7 +138,8 @@ place|String|单个地理位置信息
             "detail":"游览景点A",
             "places":[
                 {
-                    "place":"位置A"
+                    "latitude":"50.222222"
+                    “longitude":"60.222222"
                 }
             ]
         },
@@ -149,10 +151,12 @@ place|String|单个地理位置信息
             "detail":"从位置B到位置C",
             "places":[
                 {
-                    "place":"位置B"
+                    "latitude":"50.222222"
+                    “longitude":"60.222222"
                 },
                 {
-                    "place":"位置C"
+                    "latitude":"50.222223"
+                    “longitude":"60.222224"
                 }
             ]
         }
