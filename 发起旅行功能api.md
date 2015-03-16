@@ -30,6 +30,7 @@ city|城市名
 ---|---|---
 count|int|景点数量
 name|String|景点名称
+address|String|景点地址
 
 例子
 ```json
@@ -39,10 +40,12 @@ name|String|景点名称
     "count": 2,
     "detail": [
         {
-            "name": "景点A"
+            "name": "景点A",
+            "address":"地址A"
         },
         {
-            "name": "景点B"
+            "name": "景点B",
+            "address":"地址B"
         }
     ]
 }
