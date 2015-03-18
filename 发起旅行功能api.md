@@ -142,7 +142,7 @@ longitude|String|经度
             "places":[
                 {
                     "latitude":"50.222222"
-                    “longitude":"60.222222"
+                    "longitude":"60.222222"
                 }
             ]
         },
@@ -155,11 +155,11 @@ longitude|String|经度
             "places":[
                 {
                     "latitude":"50.222222"
-                    “longitude":"60.222222"
+                    "longitude":"60.222222"
                 },
                 {
                     "latitude":"50.222223"
-                    “longitude":"60.222224"
+                    "longitude":"60.222224"
                 }
             ]
         }
