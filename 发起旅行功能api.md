@@ -141,7 +141,7 @@ longitude|String|经度
             "detail":"游览景点A",
             "places":[
                 {
-                    "latitude":"50.222222"
+                    "latitude":"50.222222",
                     "longitude":"60.222222"
                 }
             ]
@@ -154,11 +154,11 @@ longitude|String|经度
             "detail":"从位置B到位置C",
             "places":[
                 {
-                    "latitude":"50.222222"
+                    "latitude":"50.222222",
                     "longitude":"60.222222"
                 },
                 {
-                    "latitude":"50.222223"
+                    "latitude":"50.222223",
                     "longitude":"60.222224"
                 }
             ]
