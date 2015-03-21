@@ -125,6 +125,7 @@ detail|String|行程描述
 places|数组|该行程过程中的地理位置信息
 latitude|String|纬度
 longitude|String|经度
+address|String|地址
 例子
 ```json
 {
@@ -142,7 +143,8 @@ longitude|String|经度
             "places":[
                 {
                     "latitude":"50.222222",
-                    "longitude":"60.222222"
+                    "longitude":"60.222222",
+                    "address":"地址1"
                 }
             ]
         },
@@ -155,11 +157,13 @@ longitude|String|经度
             "places":[
                 {
                     "latitude":"50.222222",
-                    "longitude":"60.222222"
+                    "longitude":"60.222222",
+                    "address":"地址2"
                 },
                 {
                     "latitude":"50.222223",
-                    "longitude":"60.222224"
+                    "longitude":"60.222224",
+                    "address":"地址3"
                 }
             ]
         }
