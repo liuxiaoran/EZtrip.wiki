@@ -113,6 +113,7 @@ json格式
 参数|类型|定义
 ---|---|---
 id|Number|用户id
+name|String|路线名称
 city|String|目的地城市
 start_date|String|开始日期（格式：YYYY-MM-DD）
 day_length|int|旅游天数
