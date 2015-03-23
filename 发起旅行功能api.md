@@ -131,6 +131,7 @@ address|String|地址
 ```json
 {
     "id": 1,
+    "name": 名字,
     "city": "城市A",
     "start_date": "2015-11-11",
     "day_length": 2,
