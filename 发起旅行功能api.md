@@ -57,7 +57,6 @@ address|String|景点地址
 ---|--- 
 id|用户id
 city_id|城市id
-sid|景点id
 title|景点名字
 url|景点链接
 seller|销售方
